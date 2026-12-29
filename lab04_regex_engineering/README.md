@@ -5,7 +5,7 @@ Practical exercises using Python's `re` standard library: verbose compiled patte
 ## Contents
 
 - [main.ipynb](main.ipynb) — Solutions and execution outputs for all four exercises.
-- [docs/TP2_Regex.pdf](docs/TP2_Regex.pdf) — Lab assignment specification.
+- [documents/TP2_Regex.pdf](documents/TP2_Regex.pdf) — Lab assignment specification.
 - `files/` — Raw inputs:
   - `exo1_server.log` — Mixed-format web server logs with corrupted lines and invalid IPs
   - `exo2_contacts.txt` — Unstructured contact records with varied phone and email formats

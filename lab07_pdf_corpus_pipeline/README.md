@@ -6,8 +6,8 @@ Reproducible Python pipeline that ingests 12 scientific PDFs across five publish
 
 - [main.ipynb](main.ipynb) — Corpus inventory, compiled regex unit tests, extraction pipeline, CSV export, and per-publisher manual audit.
 - [papers_dataset.csv](papers_dataset.csv) — Exported 12-row, 14-column dataset.
-- [docs/tp-06](docs/tp-06) — Lab assignment specification (6-page PDF).
-- `docs/papers/` — Source corpus: 4 Elsevier, 2 IEEE, 2 MDPI, 2 Springer, and 2 Taylor & Francis PDFs.
+- [documents/tp-06](documents/tp-06) — Lab assignment specification (6-page PDF).
+- `documents/papers/` — Source corpus: 4 Elsevier, 2 IEEE, 2 MDPI, 2 Springer, and 2 Taylor & Francis PDFs.
 
 ## Pipeline Design
 
@@ -20,7 +20,7 @@ Reproducible Python pipeline that ingests 12 scientific PDFs across five publish
 
 | Field | Description |
 | :--- | :--- |
-| `source_file` | Relative path under `docs/papers/` |
+| `source_file` | Relative path under `documents/papers/` |
 | `title` | Article title via first-page anchors (with Springer metadata fallback) |
 | `journal` | Journal or conference proceedings name |
 | `publisher` | Canonical publisher from DOI prefix, text cues, or metadata |
